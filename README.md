@@ -19,7 +19,7 @@
 
 <p align="center">
     <img src="https://github-stats-extended.vercel.app/api?username=Juuh07&theme=midnight-purple&hide=stars&hide_border=true" alt="Github Stats" />
-    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=Juuh07&langs_count=6&layout=compact&theme=midnight-purple&hide_border=true alt="Top Langs" width="310">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=Juuh07&langs_count=6&layout=compact&theme=midnight-purple&hide_border=true" alt="Top Langs" width="310">
 </p>
 
 ---
